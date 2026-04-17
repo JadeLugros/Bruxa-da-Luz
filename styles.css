@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+
+h1 {
+
+    color: rgb(120, 57, 179);
+    font-size: 70px;
+}
+
+body {
+    background-color: rgb(122, 197, 138);
+    color: rgb(104, 2, 104);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+h1 {
+    font-size: 40pix;
+    color: rgb(80, 3, 61);
+    font-weight: bold;
+}
+
+span {
+    color: goldenrod;
+}
+
+p {
+    color: rgb(50, 87, 50);
+    margin: 10px;
+}
+
+textarea {
+    resize: none;
+    width: 100%;
+    padding: 16px;
+    border: 1px solid blueviolet;
+    border-radius: 10px;
+    background: rgb(178, 146, 207);
+    color: black;
+    outline: none;
+    max-width: 640px;
+    margin: 20px;
+
+}
+
+button {
+    width: 100%;
+    max-width: 640px;
+    background: purple;
+    color: black;
+    font-size: 16px;
+    font-style: bold;
+    border-radius: 30px;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    margin-top: 20px;
+}
